@@ -1,0 +1,68 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #6dd5ed 0%, #2193b0 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+#gameContainer {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.3);
+  max-width: 480px;
+  text-align: center;
+  width: 90vw;
+}
+h1 {
+  margin-bottom: 20px;
+}
+#phraseDisplay {
+  font-size: 24px;
+  margin-bottom: 8px;
+  font-weight: bold;
+  min-height: 60px;
+}
+#translationDisplay {
+  margin-bottom: 16px;
+  font-size: 18px;
+  font-style: italic;
+  color: #555;
+}
+button {
+  margin: 8px 5px;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  background-color: #2193b0;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+button:hover {
+  background-color: #176f8e;
+}
+#inputRepeat {
+  width: 100%;
+  height: 40px;
+  margin-top: 8px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  padding: 0 12px;
+}
+#feedback {
+  margin-top: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  min-height: 24px;
+}
+#recognizedText {
+  color: #2193b0;
+  font-weight: bold;
+}
