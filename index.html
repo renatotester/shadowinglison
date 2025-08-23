@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Jogo Shadowing para Aprender Inglês</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="gameContainer">
+    <h1>Jogo Shadowing: Pratique seu Inglês</h1>
+    <p id="phraseDisplay">Clique em "Nova Frase" para começar</p>
+    <p id="translationDisplay" style="font-style: italic; color: #555;"></p>
+    <button id="playBtn">Ouvir Frase</button>
+    <button id="nextBtn">Nova Frase</button>
+    <br />
+    <button id="recordBtn">Gravar voz</button>
+    <p>Reconhecido: <span id="recognizedText" style="font-weight:bold"></span></p>
+    <input type="text" id="inputRepeat" placeholder="Digite o que você ouviu" autocomplete="off" />
+    <button id="checkBtn">Verificar Repetição</button>
+    <p id="feedback"></p>
+    <p>Frases certas: <span id="score">0</span></p>
+  </div>
+<script src="game.js"></script>
+</body>
+</html>
